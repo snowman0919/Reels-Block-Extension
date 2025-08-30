@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Remove Reels",
+    "version": "1.0",
+    "description": "인스타의 릴스 기능을 제한합니다.",
+    "permissions": ["scripting", "tabs"],
+    "host_permissions": ["https://www.instagram.com/*"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "content_scripts": [
+      {
+        "matches": ["https://www.instagram.com/*"],
+        "js": ["content.js"]
+      }
+    ]
+  }
